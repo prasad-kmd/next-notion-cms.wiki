@@ -141,10 +141,9 @@ Notion images are proxied for optimization:
 
 ### 2.3 Internal Linking Strategy
 Link to other content in your workspace:
-
-```markdown
 For authentication setup, see [[Better Auth Configuration]].
 
+```markdown
 Related tutorial: [Building a Notion CMS](/tutorials/building-notion-cms)
 ```
 

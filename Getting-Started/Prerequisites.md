@@ -54,7 +54,7 @@ git --version  # 2.30.0 or higher recommended
    - Follow the schema in [[Database Schema Reference]]
    - Share each database with your integration (critical step!)
 
-> ⚠️ **Common pitfall**: Forgetting to share databases with the integration → "Database ID invalid" errors. See [[Troubleshooting/Notion API Issues]].
+> ⚠️ **Common pitfall**: Forgetting to share databases with the integration → "Database ID invalid" errors. See [[Notion API Issues]].
 
 ### 🔐 Supabase Account
 1. **Sign up**: [supabase.com](https://supabase.com)

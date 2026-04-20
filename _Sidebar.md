@@ -1,3 +1,5 @@
+> [!CAUTION] ![Static Badge](https://img.shields.io/badge/AI_Enhanced-WIKI-blue?style=for-the-badge&logo=githubcopilot&labelColor=black) ![Static Badge](https://img.shields.io/badge/Vibe_Code-WIKI-purple?style=for-the-badge&logo=googlejules&labelColor=black)
+
 ## 🏠 Quick Access
 
 | For...              | Start Here                      |
@@ -137,17 +139,17 @@
 
 ## 📚 Resources
 
-- [[Architecture]] — System design & data flow
-- [[Changelog]] — Version history & breaking changes
-- [[Roadmap]] — Upcoming features & priorities
-- [[FAQ]] — Frequently asked questions
-- [[Glossary]] — Technical terms & definitions
+- [[Architecture]] - System design & data flow
+- [[Changelog]] - Version history & breaking changes
+- [[Roadmap]] - Upcoming features & priorities
+- [[FAQ]] - Frequently asked questions
+- [[Glossary]] - Technical terms & definitions
 
 ---
 
 ## 🤝 Contributing
 
-- [[Contributing Guidelines]]
+- [Contributing Guidelines](https://github.com/prasad-kmd/next-notion-cms/blob/main/CONTRIBUTING.md)
 - [[Code Style Guide]]
 - [[Pull Request Process]]
 - [[Issue Reporting Template]]
@@ -163,8 +165,8 @@
 | 🐛 Report Bug      | [New Issue](https://github.com/prasad-kmd/next-notion-cms/issues/new)                          |
 | 💡 Request Feature | [Feature Request](https://github.com/prasad-kmd/next-notion-cms/issues/new?labels=enhancement) |
 | 💬 Discussions     | [GitHub Discussions](https://github.com/prasad-kmd/next-notion-cms/discussions)                |
-| 📄 License         | [MIT License](https://github.com/prasad-kmd/next-notion-cms/blob/main/LICENSE)                 |
-| 🌐 Live Demo       | [Engineering Workspace](https://your-domain.com)                                               |
+| 📄 License         | [AGPL v3 License](https://github.com/prasad-kmd/next-notion-cms/blob/main/LICENSE)                 |
+| 🌐 Live Demo       | [PrasadM Blogfolio](https://prasadm.vercel.app)                                               |
 
 ---
 
@@ -180,29 +182,11 @@
 
 | Metric          | Value                                                                                                                                         |
 | --------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| 📄 Total Pages  | `{{page_count}}`                                                                                                                              |
-| 🔄 Last Updated | `{{last_updated}}`                                                                                                                            |
-| 👥 Contributors | `{{contributor_count}}`                                                                                                                       |
+| 📄 Total Pages  | `[[page_count]]`                                                                                                                              |
+| 🔄 Last Updated | `[[last_updated]]`                                                                                                                            |
+| 👥 Contributors | `[[contributor_count]]`                                                                                                                       |
 | ⭐ Repo Stars   | [![Stars](https://img.shields.io/github/stars/prasad-kmd/next-notion-cms?style=for-the-badge)](https://github.com/prasad-kmd/next-notion-cms) |
 
 > 💡 _Stats updated manually — feel free to PR updates!_
 
 ---
-
-## 🎯 Quick Actions
-
-```markdown
-<!-- Copy-paste these snippets for common tasks -->
-
-<!-- Create new Notion page -->
-
-[New Blog Post](https://notion.so/new?parent=YOUR_BLOG_DB_ID)
-
-<!-- Trigger ISR revalidation -->
-
-curl -X POST "https://your-site.com/api/revalidate?secret=YOUR_SECRET&path=/blog/slug"
-
-<!-- Check deployment status -->
-
-[![Vercel Status](https://img.shields.io/github/deployments/prasad-kmd/next-notion-cms/production?label=vercel&style=for-the-badge)](https://vercel.com/prasad-kmd/next-notion-cms)
-```

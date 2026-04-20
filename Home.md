@@ -1,4 +1,4 @@
-# ⚡ Engineering Workspace — Wiki
+# ⚡ Next Notion CMS — Wiki
 
 > A modern, high-performance technical documentation platform built with **Next.js 16**, **Tailwind CSS 4**, and **Notion as a Headless CMS**.
 
@@ -6,6 +6,8 @@
 [![Notion](https://img.shields.io/badge/Notion-CMS-000000?style=for-the-badge&logo=notion)](https://notion.so)
 [![Better Auth](https://img.shields.io/badge/Auth-Better%20Auth-4F46E5?style=for-the-badge)](https://better-auth.com)
 [![License](https://img.shields.io/github/license/prasad-kmd/next-notion-cms?style=for-the-badge)](LICENSE)
+![Static Badge](https://img.shields.io/badge/AI_Enhanced-WIKI-blue?style=for-the-badge&logo=githubcopilot&labelColor=black)
+![Static Badge](https://img.shields.io/badge/Vibe_Code-WIKI-purple?style=for-the-badge&logo=googlejules&labelColor=black)
 
 ---
 
@@ -121,7 +123,7 @@ sequenceDiagram
     Note right of Vercel: Revalidates every 3600s<br/>or on-demand via webhook
 ```
 
-> 🔄 **Real-time updates?** Enable Notion webhooks + on-demand ISR for instant revalidation (see [[Custom ContentTransformers]]).
+> 🔄 **Real-time updates?** Enable Notion webhooks + on-demand ISR for instant revalidation (see [[Custom Content Transformers]]).
 
 ---
 
@@ -213,6 +215,3 @@ Built with ❤️ by [prasad-kmd](https://github.com/prasad-kmd) and contributor
 
 *Notion is a registered trademark of Notion Labs, Inc. This project is not affiliated with or endorsed by Notion.*
 
----
-
-*🗓️ Last updated: {{last_modified}} | {{page_name}} • [[Edit this page]](https://github.com/prasad-kmd/next-notion-cms/wiki/Home/_edit)*

@@ -47,8 +47,7 @@ This guide walks you through the minimal steps to:
    - ✅ Tailwind CSS 4
    
    ```ts
-   console.log("Hello, Engineering Workspace!");
-   ```
+   console.log("Hello, Engineering Workspace!"); ```
    
    > [!TIP]
    > GitHub-style alerts like this one are supported!
@@ -113,7 +112,7 @@ Open: [http://localhost:3000/blog](http://localhost:3000/blog)
 3. Filter by `notion`
 4. ✅ Confirm successful API call to `api.notion.com/v1/query`
 
-> 🐛 **Not seeing content?** See [[Troubleshooting/Notion API Issues]].
+> 🐛 **Not seeing content?** See [[Notion API Issues]].
 
 ---
 
