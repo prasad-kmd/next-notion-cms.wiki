@@ -146,4 +146,4 @@ export function ThemeToggle() {
 
 ---
 
-*➡️ Next: Optimize build performance in [[Development/Performance Optimization]]*
+*➡️ Next: Optimize build performance in [[Performance Optimization]]*
