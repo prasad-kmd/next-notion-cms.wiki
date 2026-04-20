@@ -1,7 +1,4 @@
 ---
-
-<div align="center">
-
 ### 🔗 Quick Navigation
 
 [[🏠 Home]] • [[🚀 Getting Started]] • [[📔 Notion CMS]] • [[🔐 Auth Setup]] • [[🛠️ Development]] • [[🌐 Deployment]] • [[🔍 Troubleshooting]]
