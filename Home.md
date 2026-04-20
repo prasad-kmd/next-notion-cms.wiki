@@ -121,7 +121,7 @@ sequenceDiagram
     Note right of Vercel: Revalidates every 3600s<br/>or on-demand via webhook
 ```
 
-> 🔄 **Real-time updates?** Enable Notion webhooks + on-demand ISR for instant revalidation (see [[Advanced Topics/Custom Content Transformers]]).
+> 🔄 **Real-time updates?** Enable Notion webhooks + on-demand ISR for instant revalidation (see [[Advanced-Topics/Custom-Content-Transformers]]).
 
 ---
 
@@ -215,4 +215,4 @@ Built with ❤️ by [PrasadKMD](https://github.com/prasad-kmd) and contributors
 
 ---
 
-*🗓️ Last updated: {{date}} • [[Edit this page]](https://github.com/prasad-kmd/next-notion-cms/wiki/Home/_edit)*
+*🗓️ Last updated: {{last_modified}} | {{page_name}} • [[Edit this page]](https://github.com/prasad-kmd/next-notion-cms/wiki/Home/_edit)*
