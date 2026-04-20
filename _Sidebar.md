@@ -1,4 +1,4 @@
-> [!CAUTION] ![Static Badge](https://img.shields.io/badge/AI_Enhanced-WIKI-blue?style=for-the-badge&logo=githubcopilot&labelColor=black) ![Static Badge](https://img.shields.io/badge/Vibe_Code-WIKI-purple?style=for-the-badge&logo=googlejules&labelColor=black)
+> ![Static Badge](https://img.shields.io/badge/AI_Enhanced-WIKI-blue?style=for-the-badge&logo=githubcopilot&labelColor=black) ![Static Badge](https://img.shields.io/badge/Vibe_Code-WIKI-purple?style=for-the-badge&logo=googlejules&labelColor=black)
 
 ## 🏠 Quick Access
 
@@ -165,8 +165,8 @@
 | 🐛 Report Bug      | [New Issue](https://github.com/prasad-kmd/next-notion-cms/issues/new)                          |
 | 💡 Request Feature | [Feature Request](https://github.com/prasad-kmd/next-notion-cms/issues/new?labels=enhancement) |
 | 💬 Discussions     | [GitHub Discussions](https://github.com/prasad-kmd/next-notion-cms/discussions)                |
-| 📄 License         | [AGPL v3 License](https://github.com/prasad-kmd/next-notion-cms/blob/main/LICENSE)                 |
-| 🌐 Live Demo       | [PrasadM Blogfolio](https://prasadm.vercel.app)                                               |
+| 📄 License         | [AGPL v3 License](https://github.com/prasad-kmd/next-notion-cms/blob/main/LICENSE)             |
+| 🌐 Live Demo       | [PrasadM Blogfolio](https://prasadm.vercel.app)                                                |
 
 ---
 

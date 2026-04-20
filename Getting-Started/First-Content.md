@@ -306,9 +306,9 @@ Your site automatically:
 |-------|-------|
 | 🎨 Custom block renderers | [[Custom Block Renderers]] |
 | 📊 Adding analytics to content | Coming soon |
-| 🌍 Multi-language content strategy | [[Advanced Topics/Content Localization]] |
-| 🤖 AI-assisted content workflows | [[Advanced Topics/AI Content Tools]] |
-| 📈 Measuring content performance | [[Advanced Topics/Content Analytics]] |
+| 🌍 Multi-language content strategy | [[Content Localization]] |
+| 🤖 AI-assisted content workflows | [[AI Content Tools]] |
+| 📈 Measuring content performance | [[Content Analytics]] |
 
 > 💡 **Pro tip**: Keep a "Content Playbook" Notion page with your team's style guide, tag taxonomy, and publishing checklist.
 

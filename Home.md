@@ -9,6 +9,8 @@
 ![Static Badge](https://img.shields.io/badge/AI_Enhanced-WIKI-blue?style=for-the-badge&logo=githubcopilot&labelColor=black)
 ![Static Badge](https://img.shields.io/badge/Vibe_Code-WIKI-purple?style=for-the-badge&logo=googlejules&labelColor=black)
 
+> [!CAUTION] This WIKI is a work in progress and is AI-generated. The documentation is incomplete and may contain errors. You've been warned !
+
 ---
 
 ## 🎯 I'm here to...
