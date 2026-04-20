@@ -75,9 +75,9 @@ graph TD
         L[Environment Variables] --> Services
     end
 
-    style Client fill:#e3f2fd,stroke:#1976d2
-    style Services fill:#e8f5e9,stroke:#388e3c
-    style Deployment fill:#fff3e0,stroke:#f57c00
+    style Client fill:#292929,stroke:#1976d2
+    style Services fill:#5e5e5e,stroke:#388e3c
+    style Deployment fill:#292929,stroke:#f57c00
 ```
 
 > 💡 **Data Flow**: User request → Vercel Edge → Next.js Server Component → Notion/Supabase → Rendered HTML + Hydration
@@ -121,7 +121,7 @@ sequenceDiagram
     Note right of Vercel: Revalidates every 3600s<br/>or on-demand via webhook
 ```
 
-> 🔄 **Real-time updates?** Enable Notion webhooks + on-demand ISR for instant revalidation (see [[Advanced-Topics/Custom-Content-Transformers]]).
+> 🔄 **Real-time updates?** Enable Notion webhooks + on-demand ISR for instant revalidation (see [[Custom ContentTransformers]]).
 
 ---
 
@@ -201,15 +201,15 @@ sequenceDiagram
 - 💬 **Discussions**: [GitHub Discussions](https://github.com/prasad-kmd/next-notion-cms/discussions)
 - 📧 **Direct Contact**: Via the site's contact form (requires Telegram setup)
 
-> 🙏 **Contributions welcome!** See [[Contributing Guidelines]] to get started.
+> 🙏 **Contributions welcome!** See [Contributing Guidelines](https://github.com/prasad-kmd/next-notion-cms/blob/main/CONTRIBUTING.md) to get started.
 
 ---
 
 ## 📜 License & Attribution
 
-This project is open-source under the [[AGPL-v3.0 License]]. 
+This project is open-source under the [AGPL-v3.0 License](https://github.com/prasad-kmd/next-notion-cms/blob/main/LICENSE). 
 
-Built with ❤️ by [PrasadKMD](https://github.com/prasad-kmd) and contributors.
+Built with ❤️ by [prasad-kmd](https://github.com/prasad-kmd) and contributors.
 
 *Notion is a registered trademark of Notion Labs, Inc. This project is not affiliated with or endorsed by Notion.*
 
